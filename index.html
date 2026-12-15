@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#101b19">
+  <title>Math Adventure 3D</title>
+</head>
+<body>
+  <div id="game">
+    <div id="hud">
+      <div class="brand">
+        <span class="eyebrow">THE LOST KINGDOM</span>
+        <h1>Math Adventure</h1>
+      </div>
+
+      <div class="quest">
+        <span class="eyebrow">CURRENT OBJECTIVE</span>
+        <strong>Explore Number Forest</strong>
+        <span class="quest-subtitle">Find the ancient pathway.</span>
+      </div>
+
+      <div class="world-label">WORLD 01 / NUMBER FOREST</div>
+    </div>
+
+    <div id="crosshair"></div>
+
+    <div id="controls">
+      <div class="movement-pad">
+        <button data-key="w" class="up">W</button>
+        <button data-key="a">A</button>
+        <button data-key="s">S</button>
+        <button data-key="d">D</button>
+      </div>
+      <div class="control-hint">MOVE</div>
+    </div>
+
+    <div id="start-screen">
+      <div class="start-card">
+        <span class="eyebrow">AN ADVENTURE THROUGH KNOWLEDGE</span>
+        <h2>The Lost Kingdom</h2>
+        <p>
+          An ancient kingdom awaits. Explore the forest
+          and discover the secrets hidden within.
+        </p>
+        <button id="start-button">ENTER WORLD</button>
+        <span class="start-note">WORLD 01 · NUMBER FOREST</span>
+      </div>
+    </div>
+
+    <div id="loading">PREPARING YOUR WORLD...</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
